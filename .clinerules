@@ -1,0 +1,24 @@
+# Skills & Technical Rules for lets-watch
+
+## TypeScript & React
+- Use functional components and hooks.
+- Strictly type props and state. Avoid using `any`.
+- Create modular and reusable components.
+- Keep the UI responsive and accessible.
+
+## Testing
+- Create appropriate tests where feasible and proportionate to any new code that is developed.
+
+## Data Fetching & APIs
+- Use robust querying strategies for SPARQL endpoints (Wikidata/DBpedia) to avoid endpoint timeouts.
+- Implement rate-limiting, error-handling, and fallback strategies for external REST APIs (TMDB, OMDb, JustWatch/Watchmode).
+- Cache API responses where appropriate to minimize redundant network requests.
+
+## Git Workflow
+- Always `git add` new, deleted, or modified files automatically.
+- **NEVER** use `git commit` without asking for and receiving explicit user approval.
+
+## Project Structure & Conventions
+- Adhere to a clean architecture. Keep API logic separate from UI components.
+- Maintain documentation (e.g., `spec.md`, `Agent.md`) as the project evolves. Whenever code changes are made, evaluate if the documentation needs updating. If so, ask the user if they would like the documentation updated.
+- Use British English spelling and grammar throughout the codebase, documentation, and UI.
