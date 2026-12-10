@@ -23,6 +23,7 @@ The application will query client-side data from:
    - **Range Sliders (no min, no max, or either/both defined):** Release date, Film duration, Rotten Tomatoes score, IMDb score.
 2. **Streaming Availability:** Check where a movie is currently streaming based on the user's location.
 3. **Movie Details:** View rich metadata, ratings, related media, and an embedded YouTube player for film trailers.
+4. **Settings:** Configure API keys for external services (TMDB, OMDb, JustWatch) and user preferences.
 
 ## Architecture
 - Client-side heavy, minimal backend.
