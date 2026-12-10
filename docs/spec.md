@@ -20,11 +20,14 @@ The application will query client-side data from:
 ## Core Features
 1. **Advanced Discovery:** Filter movies using a variety of criteria. **Important:** External queries should only be made when the user explicitly clicks the "Search" button. Available filters should include:
    - **Multi-select:** Genre, Country of first release, Key actors, Places available to stream (e.g., Prime, Netflix, Disney+, BBC iPlayer), Age rating.
-   - **Range Sliders (no min, no max, or either/both defined):** Release date, Film duration, Rotten Tomatoes score.
+   - **Range Sliders (no min, no max, or either/both defined):** Release date, Film duration, Rotten Tomatoes score, IMDb score.
 2. **Streaming Availability:** Check where a movie is currently streaming based on the user's location.
-3. **Movie Details:** View rich metadata, ratings, and related media.
+3. **Movie Details:** View rich metadata, ratings, related media, and an embedded YouTube player for film trailers.
 
 ## Architecture
 - Client-side heavy, minimal backend.
 - Service layers for interacting with SPARQL and REST APIs.
-- Global state management (e.g., Zustand or React Context) for user preferences (streaming services, location).
+- Global state management (e.g., Zustand) for user preferences (streaming services, location).
+- **Data Persistence:** 
+  - **User Data:** The "My List" feature and application preferences (such as selected "Places Available" for streaming) will be saved locally using the browser's `localStorage` (via Zustand's `persist` middleware). This ensures data is retained seamlessly between sessions.
+  - **API Keys:** If users are required to provide their own credentials/API keys (e.g., TMDB, OMDb, JustWatch) to query sources, these will also be securely stored in `localStorage`. This ensures keys remain entirely on the client side and never touch a backend server.
