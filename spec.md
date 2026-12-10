@@ -19,14 +19,8 @@ The application will query client-side data from:
 
 ## Core Features
 1. **Advanced Discovery:** Filter movies using a variety of criteria. **Important:** External queries should only be made when the user explicitly clicks the "Search" button. Available filters should include:
-   - Genre
-   - Release date
-   - Country of first release
-   - Key actors
-   - Places available to stream (e.g., Prime, Netflix, Disney+, BBC iPlayer)
-   - Film duration
-   - Rotten Tomatoes score
-   - Age rating
+   - **Multi-select:** Genre, Country of first release, Key actors, Places available to stream (e.g., Prime, Netflix, Disney+, BBC iPlayer), Age rating.
+   - **Range Sliders (no min, no max, or either/both defined):** Release date, Film duration, Rotten Tomatoes score.
 2. **Streaming Availability:** Check where a movie is currently streaming based on the user's location.
 3. **Movie Details:** View rich metadata, ratings, and related media.
 
